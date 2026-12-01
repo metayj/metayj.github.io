@@ -188,7 +188,7 @@ awards:
 ## [ABOUT ME](https://fass.nus.edu.sg/geog/people/zhang-yanjie/)
 
 #### <SPAN STYLE="color:green">***2025-Present***</SPAN>
-I am a PhD student supervised by [Dr. Yingwei Yan](https://discovery.nus.edu.sg/19079-yingwei-yan) and [Dr. Hao Li](https://discovery.nus.edu.sg/28938-hao-li) in the [Department of Geography](https://fass.nus.edu.sg/geog/), and Dr. Filip Biljecki [https://filipbiljecki.com/] in the Department of Architecture at National University of Singapore. My current research focuses on developing a data quality assessment framework to evaluate the fitness-for-use of crowdsourced street-level imagery for extracting the identity and location of lane-level road features, with potential applications in lane-level map development.
+I am a PhD student supervised by [Dr. Yingwei Yan](https://discovery.nus.edu.sg/19079-yingwei-yan) and [Dr. Hao Li](https://discovery.nus.edu.sg/28938-hao-li) in the [Department of Geography](https://fass.nus.edu.sg/geog/), and [Dr. Filip Biljecki](https://filipbiljecki.com/) in the Department of Architecture at National University of Singapore. My current research focuses on developing a data quality assessment framework to evaluate the fitness-for-use of crowdsourced street-level imagery for extracting the identity and location of lane-level road features, with potential applications in lane-level map development.
 
 [`_STATEMENT OF PURPOSE_`](uploads/SoP.pdf)
 
